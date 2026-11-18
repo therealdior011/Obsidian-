@@ -62,3 +62,4 @@ Har kuni 22:00 da `hisobot-kunlik-rasm.mjs` yozadi. Davr: o'sha kunning 00:00-24
 | 2026-11-05 | 5 000 000 | 5 | 5 | 1 000 000 | 1 | Xasanov Dilshod |
 | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | — |
 | 2026-11-08 | 480 000 | 1 | 1 | 480 000 | 0 | Raxmatjonov Kamronbek |
+| 2026-11-18 | 29 060 500 | 41 | 37 | 708 793 | 10 | Murodullayev Shoxrux |
