@@ -950,3 +950,23 @@ Qoldiq HAMMA ombor bo'yicha (asosiy + agentlar mashinasi).
 | HOFFEN1 (чернитель резины силиконовый) 0.… | 647 | 839 | 12 kun | **804** |
 | GRAFF незамерзайка - 20 (OKEAN IFORLIK) 2… | 259 | 416 | 9 kun | **438** |
 | GRAFF незамерзайка - 10 c (SHAFTOLI IFORL… | 415 | 499 | 19 kun | **352** |
+
+## 2026-12-05 (12:15)
+
+- Mahsulot: **236** | Qoldiq: **30 545** dona (asosiy omborda 12 996)
+- 30 kunda sotilgan: **65 990** dona, 1 695 buyurtma
+- Zakaz kerak: **80** ta | 10 kundan kam: **44** | tugagan: **19**
+- Harakatsiz: **29** ta (670 dona) | Mavsumiy ajratildi: **22** ta (132 dona)
+
+| Mahsulot | Qoldiq | 30 kun | Yetadi | Zakaz |
+|---|---:|---:|---:|---:|
+| HOFFEN1 (бумага для полика) Qog'oz | 13 025 | 40 500 | 1 kun | **52 000** |
+| GRAFF Antifreeze -40 KO'K 1 kg | 399 | 5 452 | 0 kun | **7 275** |
+| GRAFF Antifreeze -40 QIZIL 1kg | 911 | 4 916 | 0 kun | **6 555** |
+| GRAFF Antifreeze -40 KO'K 5 kg | 78 | 1 669 | 0 kun | **2 223** |
+| GRAFF незамерзайка - 20 (OKEAN IFORLIK) 1… | 85 | 1 195 | 0 kun | **1 596** |
+| GRAFF незамерзайка - 20 (OLMA IFORLIK) 1 L | 36 | 1 074 | 0 kun | **1 440** |
+| GRAFF незамерзайка - 20 (OLMA IFORLIK) 2.… | 150 | 1 049 | 0 kun | **1 404** |
+| GRAFF Antifreeze -40 QIZIL 5 kg | 203 | 1 022 | 3 kun | **1 260** |
+| GRAFF незамерзайка - 10 c (OKEAN IFORLIK)… | 142 | 712 | 1 kun | **948** |
+| HOFFEN1 (очиститель двигатель машины) 0.5… | 276 | 751 | 4 kun | **924** |
