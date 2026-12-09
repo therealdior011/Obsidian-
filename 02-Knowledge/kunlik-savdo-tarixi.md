@@ -65,3 +65,4 @@ Har kuni 22:00 da `hisobot-kunlik-rasm.mjs` yozadi. Davr: o'sha kunning 00:00-24
 | 2026-11-18 | 29 060 500 | 41 | 37 | 708 793 | 10 | Murodullayev Shoxrux |
 | 2026-11-28 | 1 192 000 | 4 | 3 | 298 000 | 0 | Muhammad Ali |
 | 2026-12-06 | 3 994 000 | 5 | 4 | 798 800 | 0 | G'ulomjon |
+| 2026-12-06 | 7 752 000 | 8 | 7 | 969 000 | 0 | G'ulomjon |
