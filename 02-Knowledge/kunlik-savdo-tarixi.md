@@ -69,3 +69,4 @@ Har kuni 22:00 da `hisobot-kunlik-rasm.mjs` yozadi. Davr: o'sha kunning 00:00-24
 | 2026-12-09 | 0 | 0 | 0 | 0 | 0 | — |
 | 2026-12-13 | 0 | 0 | 0 | 0 | 0 | — |
 | 2026-12-20 | 1 909 000 | 6 | 6 | 318 167 | 0 | Mahkamov Abdulfayz |
+| 2026-12-27 | 3 608 000 | 7 | 6 | 515 429 | 0 | Dilmurodov Anvar |
